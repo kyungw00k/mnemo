@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/kyungw00k/mnemo/compare/v0.4.1...v0.4.2) (2026-12-25)
+
+
+### Documentation
+
+* add archive notice ([#6](https://github.com/kyungw00k/mnemo/issues/6)) ([3360101](https://github.com/kyungw00k/mnemo/commit/3360101f6ee1400e634018a4bd2f8e4d299007bb))
+
 ## [0.4.1](https://github.com/kyungw00k/mnemo/compare/v0.4.0...v0.4.1) (2026-03-17)
 
 
