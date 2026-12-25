@@ -19,6 +19,15 @@
   </a>
 </p>
 
+> [!IMPORTANT]
+> **Archived, no longer maintained** (December 2026)
+>
+> - Why: coding agents now ship built-in memory, and actively maintained tools cover the same ground
+> - Alternatives: [Claude Code auto memory](https://code.claude.com/docs/en/memory), [Codex memories](https://developers.openai.com/codex/memories), [engram](https://github.com/Gentleman-Programming/engram)
+> - Claude Code hooks: remove with `mnemo hook install --uninstall` before deleting the binary
+> - opencode and Codex CLI: remove the `mnemo` entries from their config and instruction files by hand
+> - Your data: stays in `~/.mnemo/memory.db`
+
 Persistent MCP memory server for Claude Code, opencode, and Codex CLI — single Go binary, vector search in SQLite and PostgreSQL.
 
 ---
